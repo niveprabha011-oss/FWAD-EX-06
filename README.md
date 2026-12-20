@@ -125,7 +125,9 @@ PROGRAM :
 </html>
 OUTPUT:
 
+
 <img width="612" height="797" alt="image" src="https://github.com/user-attachments/assets/accbd8d7-a64b-4cd9-ae84-8fc9c36e2909" />
+
 <img width="548" height="752" alt="image" src="https://github.com/user-attachments/assets/81d7dc46-4f30-4388-8084-27ab25115c1d" />
 
 RESULT:
